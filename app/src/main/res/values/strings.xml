@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Electronic Shop</string>
+
+    <!-- Authentication -->
+    <string name="login">Đăng nhập</string>
+    <string name="register">Đăng ký</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="email">Email</string>
+    <string name="password">Mật khẩu</string>
+    <string name="confirm_password">Xác nhận mật khẩu</string>
+    <string name="full_name">Họ và tên</string>
+    <string name="phone">Số điện thoại</string>
+
+    <!-- Navigation -->
+    <string name="products">Sản phẩm</string>
+    <string name="cart">Giỏ hàng</string>
+    <string name="profile">Thông tin</string>
+
+    <!-- Product -->
+    <string name="product_detail">Chi tiết sản phẩm</string>
+    <string name="add_to_cart">Thêm vào giỏ</string>
+    <string name="price">Giá</string>
+    <string name="description">Mô tả</string>
+
+    <!-- Cart -->
+    <string name="quantity">Số lượng</string>
+    <string name="total">Tổng cộng</string>
+    <string name="checkout">Thanh toán</string>
+    <string name="remove">Xóa</string>
+
+    <!-- Common -->
+    <string name="loading">Đang tải...</string>
+    <string name="error">Lỗi</string>
+    <string name="retry">Thử lại</string>
+    <string name="cancel">Hủy</string>
+    <string name="confirm">Xác nhận</string>
+    <string name="save">Lưu</string>
+    <string name="edit">Chỉnh sửa</string>
+</resources>
+

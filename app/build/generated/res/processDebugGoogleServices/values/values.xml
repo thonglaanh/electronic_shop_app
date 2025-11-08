@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">302514557861</string>
+    <string name="google_api_key" translatable="false">AIzaSyCZ4WircLH_wCzP75OQABsR40YfgyoKEGk</string>
+    <string name="google_app_id" translatable="false">1:302514557861:android:35f15d82f5d36aad5d4e4c</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCZ4WircLH_wCzP75OQABsR40YfgyoKEGk</string>
+    <string name="google_storage_bucket" translatable="false">electronic-63890.firebasestorage.app</string>
+    <string name="project_id" translatable="false">electronic-63890</string>
+</resources>

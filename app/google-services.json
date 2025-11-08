@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "302514557861",
+    "project_id": "electronic-63890",
+    "storage_bucket": "electronic-63890.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:302514557861:android:35f15d82f5d36aad5d4e4c",
+        "android_client_info": {
+          "package_name": "com.decade.electronicshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZ4WircLH_wCzP75OQABsR40YfgyoKEGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

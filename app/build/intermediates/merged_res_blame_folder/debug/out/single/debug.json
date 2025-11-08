@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "/Users/decade/.gradle/daemon/8.2/com.decade.electronicshop.app-merged_res-64:/xml_backup_rules.xml.flat",
+        "source": "/Users/decade/.gradle/daemon/8.2/com.decade.electronicshop.app-main-66:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.decade.electronicshop.app-merged_res-64:/drawable_rounded_button.xml.flat",
+        "source": "com.decade.electronicshop.app-main-66:/drawable/rounded_button.xml"
+    },
+    {
+        "merged": "com.decade.electronicshop.app-merged_res-64:/drawable_gradient_background.xml.flat",
+        "source": "com.decade.electronicshop.app-main-66:/drawable/gradient_background.xml"
+    },
+    {
+        "merged": "com.decade.electronicshop.app-merged_res-64:/drawable_card_background.xml.flat",
+        "source": "com.decade.electronicshop.app-main-66:/drawable/card_background.xml"
+    },
+    {
+        "merged": "/Users/decade/.gradle/daemon/8.2/com.decade.electronicshop.app-merged_res-64:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/decade/.gradle/daemon/8.2/com.decade.electronicshop.app-main-66:/xml/data_extraction_rules.xml"
+    }
+]
